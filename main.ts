@@ -1,5 +1,5 @@
-import { writeFileSync, mkdirSync } from "node:fs";
-const warning = "Put the phone down — that 100x long you're about to open at 3 a.m. is liquidated in nine minutes, and you'll spend a year saying you almost called the bottom.";
+import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const line = "Don't click Buy: that coin is six minutes old, the dev wallet holds 40% of the supply, and your whole research was liking the ticker — in twenty minutes, you are the exit liquidity.";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(`${outDir}/entry.txt`, warning);
+writeFileSync(`${outDir}/entry.txt`, line + "\n");
