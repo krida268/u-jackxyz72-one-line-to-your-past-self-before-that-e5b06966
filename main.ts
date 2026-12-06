@@ -1,5 +1,6 @@
-import { mkdirSync, writeFileSync } from "node:fs";
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const line = "Don't click Buy: that coin is six minutes old, the dev wallet holds 40% of the supply, and your whole research was liking the ticker — in twenty minutes, you are the exit liquidity.";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(`${outDir}/entry.txt`, line + "\n");
+import { mkdirSync as rentMk } from "node:fs";
+import { writeFileSync as rentWr } from "node:fs";
+const rentDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const rentLine = "Don't 50x the rent money at 3 a.m. — that green candle liquidates in nine minutes, and your landlord won't take a screenshot of almost as payment.";
+rentMk(rentDir, { recursive: true });
+rentWr(`${rentDir}/entry.txt`, rentLine + "\n", "utf8");
